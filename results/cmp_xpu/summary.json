@@ -1,0 +1,13 @@
+{
+  "tag": "cmp_xpu",
+  "seed": 0,
+  "steps": 60000,
+  "device": "xpu:0 (Intel(R) Arc(TM) 140V GPU (16GB))",
+  "wall_time_s": 230.37136210000608,
+  "steps_per_s": 260.4490395553311,
+  "best_eval_return": 113.8,
+  "final_eval_return_mean": 113.35,
+  "final_eval_length_mean": 113.35,
+  "num_parameters": 17410,
+  "horizon": 500
+}

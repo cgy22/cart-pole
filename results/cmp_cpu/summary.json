@@ -1,0 +1,13 @@
+{
+  "tag": "cmp_cpu",
+  "seed": 0,
+  "steps": 60000,
+  "device": "cpu",
+  "wall_time_s": 85.56099379999796,
+  "steps_per_s": 701.2541268542562,
+  "best_eval_return": 95.0,
+  "final_eval_return_mean": 50.5,
+  "final_eval_length_mean": 50.5,
+  "num_parameters": 17410,
+  "horizon": 500
+}

@@ -1,0 +1,13 @@
+{
+  "tag": "cfgA",
+  "seed": 0,
+  "steps": 150000,
+  "device": "cpu",
+  "wall_time_s": 297.4462502999959,
+  "steps_per_s": 504.29279188664924,
+  "best_eval_return": 500.0,
+  "final_eval_return_mean": 232.0,
+  "final_eval_length_mean": 232.0,
+  "num_parameters": 17410,
+  "horizon": 500
+}

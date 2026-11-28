@@ -1,0 +1,13 @@
+{
+  "tag": "cfgD",
+  "seed": 0,
+  "steps": 120000,
+  "device": "cpu",
+  "wall_time_s": 229.81917149999936,
+  "steps_per_s": 522.1496501652837,
+  "best_eval_return": 220.2,
+  "final_eval_return_mean": 151.7,
+  "final_eval_length_mean": 151.7,
+  "num_parameters": 17410,
+  "horizon": 500
+}

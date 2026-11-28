@@ -1,0 +1,30 @@
+{
+  "label": "phaseA",
+  "runs": [
+    "phaseA_seed0",
+    "phaseA_seed1",
+    "phaseA_seed2",
+    "phaseA_seed3",
+    "phaseA_seed4"
+  ],
+  "horizons": {
+    "500": {
+      "length_mean": 500.0,
+      "length_std": 0.0,
+      "length_min": 500.0,
+      "length_max": 500.0
+    },
+    "2000": {
+      "length_mean": 2000.0,
+      "length_std": 0.0,
+      "length_min": 2000.0,
+      "length_max": 2000.0
+    },
+    "5000": {
+      "length_mean": 5000.0,
+      "length_std": 0.0,
+      "length_min": 5000.0,
+      "length_max": 5000.0
+    }
+  }
+}

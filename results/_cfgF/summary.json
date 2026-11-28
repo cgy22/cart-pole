@@ -1,0 +1,13 @@
+{
+  "tag": "cfgF",
+  "seed": 0,
+  "steps": 120000,
+  "device": "cpu",
+  "wall_time_s": 264.12834839998686,
+  "steps_per_s": 454.32457639221724,
+  "best_eval_return": 500.0,
+  "final_eval_return_mean": 151.85,
+  "final_eval_length_mean": 151.85,
+  "num_parameters": 17410,
+  "horizon": 500
+}

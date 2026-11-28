@@ -1,0 +1,13 @@
+{
+  "tag": "phaseA",
+  "seed": 3,
+  "steps": 300000,
+  "device": "cpu",
+  "wall_time_s": 808.9169126999914,
+  "steps_per_s": 370.8662722833477,
+  "best_eval_return": 500.0,
+  "final_eval_return_mean": 130.75,
+  "final_eval_length_mean": 130.75,
+  "num_parameters": 17410,
+  "horizon": 500
+}

@@ -1,0 +1,30 @@
+{
+  "ckpt": "results/phaseA_seed1/ckpt_best.pt",
+  "horizon": 20000,
+  "cap": 20000,
+  "episodes": 5,
+  "return_mean": 20000.0,
+  "return_std": 0.0,
+  "length_mean": 20000.0,
+  "length_std": 0.0,
+  "length_median": 20000.0,
+  "length_min": 20000,
+  "length_max": 20000,
+  "lengths": [
+    20000,
+    20000,
+    20000,
+    20000,
+    20000
+  ],
+  "hit_cap_rate": 1.0,
+  "survive_500_rate": 1.0,
+  "survive_2000_rate": 1.0,
+  "survive_5000_rate": 1.0,
+  "train_meta": {
+    "step": 140000,
+    "hidden": 128,
+    "gamma": 0.99,
+    "double": true
+  }
+}

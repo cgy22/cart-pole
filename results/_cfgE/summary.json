@@ -1,0 +1,13 @@
+{
+  "tag": "cfgE",
+  "seed": 0,
+  "steps": 120000,
+  "device": "cpu",
+  "wall_time_s": 264.7479575000034,
+  "steps_per_s": 453.2612871999153,
+  "best_eval_return": 500.0,
+  "final_eval_return_mean": 500.0,
+  "final_eval_length_mean": 500.0,
+  "num_parameters": 17410,
+  "horizon": 500
+}
